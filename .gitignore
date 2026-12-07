@@ -1,0 +1,15 @@
+# Generated data and training artifacts
+data-bin/
+runs/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/

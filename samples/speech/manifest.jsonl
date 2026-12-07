@@ -1,0 +1,12 @@
+{"split": "train", "audio": "train/s0.wav", "speaker": "s0", "id": "s0", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "train", "audio": "train/s1.wav", "speaker": "s1", "id": "s1", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "train", "audio": "train/s2.wav", "speaker": "s2", "id": "s2", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "train", "audio": "train/s3.wav", "speaker": "s3", "id": "s3", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "dev", "audio": "dev/s4.wav", "speaker": "s4", "id": "s4", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "dev", "audio": "dev/s5.wav", "speaker": "s5", "id": "s5", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "dev", "audio": "dev/s6.wav", "speaker": "s6", "id": "s6", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "dev", "audio": "dev/s7.wav", "speaker": "s7", "id": "s7", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "test", "audio": "test/s8.wav", "speaker": "s8", "id": "s8", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "test", "audio": "test/s9.wav", "speaker": "s9", "id": "s9", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "test", "audio": "test/s10.wav", "speaker": "s10", "id": "s10", "text": "", "dur_s": 1.5, "corpus": "sample"}
+{"split": "test", "audio": "test/s11.wav", "speaker": "s11", "id": "s11", "text": "", "dur_s": 1.5, "corpus": "sample"}

@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+soundfile>=0.14
+tqdm
+pyroomacoustics

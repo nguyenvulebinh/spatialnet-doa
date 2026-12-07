@@ -1,0 +1,7 @@
+torch
+torchaudio
+transformers>=4.53
+datasets>=4.0
+accelerate>=1.0
+torchmetrics[audio]>=1.9
+soundfile>=0.14

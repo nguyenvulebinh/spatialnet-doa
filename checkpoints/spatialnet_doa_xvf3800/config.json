@@ -1,0 +1,43 @@
+{
+  "architectures": [
+    "SpatialNetModel"
+  ],
+  "channels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "conv_groups": [
+    8,
+    8
+  ],
+  "dim_doa_embed": 64,
+  "dim_ffn": 192,
+  "dim_hidden": 96,
+  "dim_squeeze": 8,
+  "encoder_kernel_size": 5,
+  "full_share": 0,
+  "kernel_size": [
+    5,
+    3
+  ],
+  "model_type": "spatialnet_doa",
+  "n_fft": 512,
+  "n_hop": 256,
+  "norms": [
+    "LN",
+    "LN",
+    "GN",
+    "LN",
+    "LN",
+    "LN"
+  ],
+  "num_freqs": 257,
+  "num_heads": 2,
+  "num_layers": 8,
+  "ref_channel": 0,
+  "sample_rate": 16000,
+  "torch_dtype": "float32",
+  "transformers_version": "4.53.3"
+}

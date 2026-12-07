@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialnet-doa"
+version = "0.1.0"
+description = "Direction-conditioned SpatialNet and the audio-only mixer that trains it."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "soundfile",
+    "torch",
+    "torchaudio",
+    "transformers",
+    "datasets",
+    "accelerate",
+    "torchmetrics",
+]
+
+[project.optional-dependencies]
+data = ["scipy", "pandas", "tqdm", "pyroomacoustics"]
+viz = ["scipy", "pyroomacoustics", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["synth*", "spatialnet_doa*", "estimator_doa*"]
